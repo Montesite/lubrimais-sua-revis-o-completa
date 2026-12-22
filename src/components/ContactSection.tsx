@@ -4,7 +4,7 @@ import bgContact from "@/assets/bg-contact.jpg";
 
 const contacts = [
   { icon: Mail, label: "E-mail", value: "kleberczampoli@gmail.com", href: "mailto:kleberczampoli@gmail.com", external: false },
-  { icon: Phone, label: "WhatsApp", value: "Fale conosco", href: "https://wa.me/5599999999999", external: true },
+  { icon: Phone, label: "WhatsApp", value: "Fale conosco", href: "https://wa.me/5518981517604", external: true },
   { icon: MapPin, label: "Endereço", value: "Rua Usina de Canoas, 1101", href: "https://www.google.com/maps/search/Rua+Usina+de+Canoas+1101+Rosana+SP", external: true },
   { icon: Instagram, label: "Instagram", value: "@lubrimaislubrificantes", href: "https://www.instagram.com/lubrimaislubrificantes", external: true },
 ];

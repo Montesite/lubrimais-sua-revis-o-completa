@@ -80,7 +80,7 @@ const HeroSection = () => {
           transition={{ duration: 0.8, delay: 0.7 }}
         >
           <motion.a
-            href="https://wa.me/5599999999999"
+            href="https://wa.me/5518981517604"
             target="_blank"
             rel="noopener noreferrer"
             className="bg-accent text-accent-foreground px-6 sm:px-8 py-3 sm:py-4 rounded-lg font-heading font-bold text-base sm:text-lg transition-all w-full sm:w-auto text-center"

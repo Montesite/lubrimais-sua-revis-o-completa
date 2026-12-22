@@ -93,7 +93,7 @@ const VitrineSection = () => {
                 </motion.span>
               </motion.a>
               <motion.a
-                href="https://wa.me/5599999999999"
+                href="https://wa.me/5518981517604"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center justify-center gap-2 bg-primary-foreground/10 text-primary-foreground border border-primary-foreground/40 px-6 sm:px-8 py-3 sm:py-4 rounded-lg font-heading font-semibold text-base sm:text-lg hover:bg-primary-foreground/20 transition-colors w-full sm:w-auto"
